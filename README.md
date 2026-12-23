@@ -5,16 +5,21 @@ The generated images are EFI enabled and wont boot under legacy bios
 
 Here is a sample command line using [virt-install]
 
+```
   sudo apt install virtinst
   virt-install --name myhost --memory 512 --disk <disk> --boot uefi --graphics none
+```
 
 To remove the VM
 
+```
   virsh destroy myhost
   virsh undefine myhost --nvram
+```
 
 ### Boot logs
 
+```
   ❯ virt-install --name host --memory 512 --disk host.22.10.qcow2 --boot uefi --graphics none
   WARNING  No operating system detected, VM performance may suffer. Specify an OS with --os-variant for optimal results.
 
@@ -173,3 +178,4 @@ To remove the VM
                 `-`
   Last login: Thu Jan 12 16:45:21 UTC 2023 on tty1
   admin@host:~$
+```
